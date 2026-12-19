@@ -19,9 +19,9 @@ storyRoundel: MythaxisKnot
 chapterMarker: MythaxisKnot
 
 colorScheme:
-  primary: "#8ff2f8"
-  secondary: "#066cea"
-  accent: "#d2b931"
+  primary: "#cecece"
+  secondary: "#5d5d5d"
+  accent: "#8e8e8e"
 
 type: stock
 slug: the-banshee-boy

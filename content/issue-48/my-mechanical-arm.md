@@ -6,8 +6,8 @@ issue: Issue 48
 genres:
 - crime, science fiction
 authors:
-- C. E. O'Conaing
-copyright: '© C. E. O'Conaing 2026 All Rights Reserved'
+- C. E. O’Conaing
+copyright: "© C. E. O’Conaing 2026 All Rights Reserved"
 
 description: "We close the issue's fiction with a point-of-view becoming increasingly commonplace throughout our world. And yes indeed, more unplanned alignment with the last issue, though perceptible perhaps only to myself. But I'll say no more of that before Sylvie Soul's short story has its moment. And after you've read it, why not hop back an issue to see if you can tell what I've been talking about… if anything…"
 
