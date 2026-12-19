@@ -9,12 +9,12 @@ authors:
 - Bill Ryan
 copyright: '© Bill Ryan 2026 All Rights Reserved'
 
-description: "When I read Mattia Ravasi's review of The Immeasurable Heaven I felt uncontrollably moved to buy a copy the same day - editorial privilege I guess, and possibly a spoiler for what Mattia thought about it. I finished it a few days before the review itself, but it's clearly time to let the man speak for himself."
+description: "Bill Ryan's latest review essay takes as its subject a book by one of the genre's unquestionable masters. Crime writing comes in many flavours"
 
 image: images/DirtySnow1000.jpg
 imageCopyright: "The image shows author [Georges Simenon](https://www.goodreads.com/author/show/9693.Georges_Simenon) and [the NYBR edition cover](https://www.goodreads.com/book/show/19215249-dirty-snow), both via Goodreads."
 
-chapterMarker: MythaxisGalaxy
+chapterMarker: MythaxisIcon
 
 colorScheme:
   primary: "#0090ff"

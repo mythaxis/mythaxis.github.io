@@ -9,7 +9,7 @@ authors:
 - Callum Gracey
 copyright: '© Callum Gracey 2026 All Rights Reserved'
 
-description: "XXXX."
+description: "When justice is served it's supposed to be a good thing, right? Circumstance, though: when it comes to political action, one man's justice is another man's oppression. On the other hand, some are simply born bad and maybe better get what's coming to them. Callum Gracey takes us back to the Troubles of Northern Ireland for a historical tale of crime and punishment with a rich and stinking vein of horror running through it."
 
 image: images/BansheeBoy1000.jpg
 imageCopyright: "The title picture was created from a free to use image by [Desertrose7](https://pixabay.com/photos/prison-jail-dark-creepy-lockup-1331203/) - many thanks!"
