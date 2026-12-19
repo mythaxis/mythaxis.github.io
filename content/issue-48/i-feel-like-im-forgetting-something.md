@@ -11,7 +11,7 @@ copyright: '© Kurt Newton 2026 All Rights Reserved'
 
 description: "As we move through this issue, do I sense some overlap with the previous, in the themes and my arrangement of stories? Get in line, subconscious, and back on topic. Torture doesn't work, They claim (unless, as in i46's 'Strip-Mine', we are torturing ourselves). It seems J. M. J. Brewer's affectless perpetrators here perform torture almost for torture's sake. So They're wrong: torture does work. Just not how, and on whom, it is expected to."
 
-image: images/MagnificentCanvas1000.jpg
+image: images/ForgettingSomething1000.jpg
 imageCopyright: "The title picture was created from free to use images by [Jan van der Wolf](https://www.pexels.com/photo/tiled-walls-and-flooring-in-communal-bathroom-22589689/), [cottonbro studio](https://www.pexels.com/photo/blue-and-green-paint-dripping-down-a-person-s-hand-7848673/), and [kaboompics](https://www.pexels.com/photo/close-up-of-pistol-5202433/) - many thanks!"
 
 audio: 

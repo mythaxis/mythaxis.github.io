@@ -1,9 +1,9 @@
 ---
 title: "Table of Contents"
-date: 2026-10-10
-issue: Issue 47
+date: 2026-12-22
+issue: Issue 48
 
-description: Issue 47
+description: Issue 48
 
 type: page
 slug: contents
