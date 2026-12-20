@@ -9,7 +9,7 @@ authors:
 - Jonathan Laidlow
 copyright: '© Jonathan Laidlow 2026 All Rights Reserved'
 
-description: "Folk horror and comedy have long gone hand in hand in England, from The Slaughtered Lamb of American Werewolf in London, to TV's The League of Gentlemen, to of course The Wicker Man (well, the remake provided some giggles, anyway). Add to your list of places not to visit Jonathan Laidlow's quaint northern coastal community of Seaforth, where the worst that could happen to an incautious visitor during the festive season is being kissed under the mistletoe. By what, though…"
+description: "Folk horror and comedy have long gone hand in hand in England, from The Slaughtered Lamb of American Werewolf in London, to TV's The League of Gentlemen, to of course The Wicker Man (well, the remake provided some giggles, anyway). Add to your list of places not to visit Jonathan Laidlow's quaint northern community of Seaforth, where the worst that could happen to an incautious visitor during the festive season is being kissed under the mistletoe. By what, though…"
 
 image: images/SecretSantaSeaforth1000.jpg
 imageCopyright: "The title picture was created from free to use images by [Canshotz](https://www.pexels.com/photo/elegant-holiday-table-setting-with-candles-37609575/), [Ylloh](https://pixabay.com/photos/fish-ocean-floor-dead-fishing-4001087/), [Cup of Couple](https://www.pexels.com/photo/pumpkin-soup-with-paprika-and-parsley-7656556/), [Amar Preciado](https://www.pexels.com/photo/fish-bone-on-top-of-stones-14030771/), and [Positive_Images](https://pixabay.com/photos/christmas-cracker-two-christmas-3012548/) - many thanks!"

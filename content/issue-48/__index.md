@@ -22,9 +22,9 @@ issueRoundel: MythaxisIcon
 # or storyRoundel: and chapterMarker:
 
 colorScheme:
-  primary: "#5d5d5d"
-  secondary: "#cecece"
-  accent: "#8e8e8e"
+  primary: "#232323"
+  secondary: "#c7ccb8"
+  accent: "#111111"
 
 menus:
   issue:

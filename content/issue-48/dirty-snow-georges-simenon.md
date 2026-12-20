@@ -9,7 +9,7 @@ authors:
 - Bill Ryan
 copyright: '© Bill Ryan 2026 All Rights Reserved'
 
-description: "Bill Ryan's latest review essay takes as its subject a book by one of the genre's unquestionable masters. Crime writing comes in many flavours"
+description: "Crime writing comes in many flavours and Georges Simenon evidently spanned the range. Bill Ryan's latest review essay takes as its subject a book by one of the genre's unquestionable masters – not to mention surely one of history's most prolific authors in any genre."
 
 image: images/DirtySnow1000.jpg
 imageCopyright: "The image shows author [Georges Simenon](https://www.goodreads.com/author/show/9693.Georges_Simenon) and [the NYBR edition cover](https://www.goodreads.com/book/show/19215249-dirty-snow), both via Goodreads."

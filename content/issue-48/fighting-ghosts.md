@@ -9,7 +9,7 @@ authors:
 - C. Inanen
 copyright: '© C. Inanen 2026 All Rights Reserved'
 
-description: "The Police Procedural – one of the cornerstones of the crime fiction genre, and not an easy thing to offer up in short story form. Without the span of a novel, where's the proper room to sink into the detail of a case, to explore the personalities of society's guardians, to expose the shortcomings of our institutions of law and order, to render the relentless frustration of a never ending grind? Better ask C. Inanen, since he found a way."
+description: "The Police Procedural – cornerstone of the crime fiction genre, and not an easy thing to offer up in short story form. Without the span of a novel, where's the proper room to sink into the detail of a case, to explore the personalities of society's guardians, to expose the shortcomings of our institutions of law and order, to render the relentless frustration of a never ending grind? Ask C. Inanen, since he finds a way."
 
 image: images/FightingGhosts1000.jpg
 imageCopyright: "The title picture was created from a free to use image by [RDNE Stock project](https://www.pexels.com/photo/a-man-and-a-woman-in-black-formal-suit-holding-a-cup-of-coffee-while-looking-at-the-camera-6069526/) - many thanks!"

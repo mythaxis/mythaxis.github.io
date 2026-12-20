@@ -9,7 +9,7 @@ authors:
 - Andrew Leon Hudson
 copyright: '© Andrew Leon Hudson 2026 All Rights Reserved'
 
-description: "XXXXX"
+description: "As always, we wrap up the issue and the year with selected highlights of online crime fiction to catch the editor's eye. The pool of dedicated crime zines always seems to shrink on me, but there are still holdouts worth dipping into!"
 
 image: /images/shared/ShortCrimeReviews1000.jpg
 imageCopyright: "The image was created using Creative Commons images – many thanks to [Darcy Lawrey](https://www.pexels.com/photo/photo-of-books-1117153/) and [Luis Quintero](https://www.pexels.com/photo/black-book-2294881/)."
