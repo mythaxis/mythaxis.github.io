@@ -29,22 +29,34 @@ cardLayout: stock-right
 
 ---
 
-In 1975, the Romanian writer Gheorghe Săsărman published *Cuadratura cercului* (*"Squaring the Circle"*), a kind of travelogue through non-existent cities which by their strange natures impose striking physical or psychic impacts on their inhabitants; the implied social criticism was sufficient to see the collection heavily censored on release. In 2022, *[Sci Phi Journal](https://www.sciphijournal.org/)* began publishing new translations of the missing entries. In 2026, they published another, **[Homogenia](https://www.sciphijournal.org/index.php/2026/09/24/homogenia/)** - oh, and their co-editor received the European SF Translation award at EuroCon! Coincidence? Maybe just well-earned.
+Let's kick off the beginning of the end at *[Mystery Tribune](https://mysterytribune.com/)*, "an independent magazine of crime and mystery" which posts fiction, amongst other things, daily online. Makes for a lot of material to dig through across the year, and like every magazine out there not everything will appeal to every reader every time, but since they've been going for about 15 years now they must be doing something right. 
 
-Translated by Monica Cure, **Homogenia** describes a city *"made up of absolutely identical neighborhoods"* where *"along identical streets were strung identical houses, in whose identical rooms lived identical people."* Maybe urban planning hasn't realised this wholly self-contained vision yet, but suburbias everywhere certainly take a local stab at it. Săsărman's text isn't a story as such, but it is instantly and oppressively evocative in a way that dark speculative fiction should strive for. Cast an eye over [the other examples on show](https://www.sciphijournal.org/?s=S%C4%83s%C4%83rman) in *Sci Phi Journal* and you'll find this is no one-off.
+As is so often the case, my eye was first caught by a title: **[The Lights Go Out In South Boston](https://mysterytribune.com/the-lights-go-out-in-south-boston-hard-boiled-short-story-by-jerry-cronin/)** is a hard-boiled story by Jerry Cronin, and sets out its stall with some chewy character description, that of Barry "One Punch" Watkins, a trouble-maker famed for picking (short) fights in the Irish bars of the titular locale to an extent that borders on celebrity.
 
----
+But, appropriately, given his status as a notorious local fixture, One Punch proves only to be background to much of the story that follows, narrated by the son of a much more ordinary joe, Little Murray Coughlin. Employed by a local crime boss who, like all the others, claims to be protecting the traditional neighbourhoods from outside threats, Little Murray ends up part of a gambling scheme, with One Punch the muscle sent to deal with anyone too slow to pay off his debts on a loss.
 
-My second recommendation comes with a warning attached: *the pun that the editors of* [Phano](https://www.phano.com/) *include in their introduction to T. R. Tuttle's sweet, atypical buddy-story is* (and recognise that this is coming from a master of the form) *Very Very Bad.* And yes, I do mean to say that I'm also responsible for very very bad puns, so imagine a wink and a smile and a nod of respectful acknowledgement there too.
-
-**[Goo Duty](https://www.phano.com/articles/goo-duy)** introduces us to a post-first encounter (but instantly everyday-seeming) world, in which ordinary citizens take turns to introducing their structurally inhuman alien neighbours to their new home and help them decide what to do with their lives. It's the first time escorting solo for our narrator, who is mounted and ridden by their day's gooey companion rather like it's a sentient backpack as they go for a stroll in the woods outside town. The undoubted weirdness of the experience is compounded by the narrator's insecurities; how can you help someone else find their calling in life when you consider yourself to be boring and directionless?
-
-Inspiration, however, can be found in unexpected places, and no matter how different we might seem at first, people are often quite similar under the ski— I mean, *under the surface.*
+The story is more about the journey than the destination – most likely you'll see where it's heading before it gets there – but this is nice writing, with the detail along the way providing plenty of interest, and the closing lines put a nice little wrapper on things.
 
 ---
 
-Finally, it's unnecessary, unrequested divulgence time: your editor has never dreamed of losing his teeth, that so supposedly universal hint at festering anxiety. No, instead, he has one where a tooth painlessly splinters into countless pointy shards, shifting in their gum socket like a cluster of cocktail sticks at every compulsive touch of the tongue. Not often! But more than once. Four times a year, right around magazine deadline day, funnily enough…
+But what's this I see? When I survey the spoils of my year's online crime reading, can it be that Carson Winter's **[Harvest](https://coldcallermag.substack.com/p/harvest)** was published on the exact same day as *The Lights Go Out In South Boston*, March 11th, 2026? Apparently so, because it's right there in black and white in *[Cold Caller]()*, which offers stories amongst which are those about people "who have very good reasons to do terrible things".
 
-Anyway, despite clearly not having any suppressed emotional issues *at all*, you can probably see why EC Hallewell's **[Every Anxious Person Dreams of Teeth](https://magazine.trollbreath.com/every-anxious-person-dreams-of-teeth/)** might catch my attention. And I happen to think that it's just great: the dental horrors kick in right there in sentence one and quickly escalate to levels of fairly spectacular absurdity - if the narrator had only thought to keep them all under their pillow they'd be able to retire at thirty.
+Not to say that applies in this case. **Harvest** is the story of a trio of siblings (Lars, 15, Brett, 11, and Kristy, 7) living in a run-down rural property somewhere Minnesota-like, eking out survival and largely invisible to the local community. With Kristy sent to scout out potential targets, cute enough to get in a farmhouse door for a look around, the elder brothers later go looking for daywork at her likeliest finds, to earn a bit of money to keep them in beer and basics for another solitary spell.
 
-But that's okay, because here *[Trollbreath Magazine](https://magazine.trollbreath.com/)* delivers the kind of tale where overcoming (or at least confronting) one's inner fears is well rewarded. Just like a long-dreaded, much-delayed trip to the dentist, this one ultimately left me with a smile on my face.
+And for another reason.
+
+With its unspecified point in time but Depression era air, you could guess at why three grown-up-too-fast children are forced to fend for themselves this way. When the facts start to become clear, in a manner both heart-breaking and sinister, you'll probably find you have to admit you guessed wrong.
+
+---
+
+Finally breaking free of the grip of that fateful Wednesday in March, and in order that I'm able to end Mythaxis Magazine's 2026 on the highest possibly note of pure, unadulterated class, my no-prize-attached award for least expected climax came courtesy of *[GUILTY](https://www.guiltycrimemag.com/)*, which seeks to update the crime fiction zines of the 1950s for the modern age.
+
+Arriving a whole three months later than those previous yarns, Jay Randall's [**Dental Work**](https://www.guiltycrimemag.com/flash/dental-work-by-jay-randall) was my pick from *GUILTY*'s punchy online flash output. It briefly introduces low-life hustler Coleman Hayes and his honey-trap hooking collaborator Natasha as they make to profit on the lusty interests of yet another unfortunate, who finds himself swinging in the wind when confronted by Coleman, a camera, and a handgun. Coleman's not all bad though: he just wants a payday, with the incriminating photography merely an encouragement not to turn to the authorities rather than long-term blackmail fodder.
+
+It has a happy ending, you'll be pleased to hear, which I'm not going to completely spoil. But, as the top comment under the story rightly mentions, when Chekhov's eighteen-inch purple latex dildo with dangling rubber balls gets name-dropped at the start of a piece, it's probably going to be important again.
+
+*Which end, though: balls or business?*
+
+---
+
+## Ahh, yes: *class*. Have a good 2027, all!

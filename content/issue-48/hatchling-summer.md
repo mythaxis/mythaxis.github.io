@@ -9,7 +9,7 @@ authors:
 - Rebecca Halsey
 copyright: '© Rebecca Halsey 2026 All Rights Reserved.'
 
-description: "For an immediate change of pace, we turn our back on the dour north-west coast of England for the sunlit south-east charms of the USA, where Rebecca Halsey's heroine thought to reach for her dreams and came crashing down hard. Not every crime is outlandish in scale, but small accumulations can have unexpectedly big effects. Including a change in what you dream for."
+description: "For an immediate change of pace, we turn our back on the dour north-west coast of England for the sunlit south-east charms of the USA, where Rebecca Halsey's heroine thought to reach for her dreams and came crashing down hard instead. Not every crime is outlandish in scale, but small accumulations can have unexpectedly big effects. Including a change in what a person might dream for."
 
 image: images/HatchlingSummer1000.jpg
 imageCopyright: "The title picture was created from free to use images by [MART PRODUCTION](https://www.pexels.com/photo/close-up-photo-of-a-fearful-woman-having-ophidiophobia-8458966/) ([twice!](https://www.pexels.com/photo/a-woman-overcoming-her-fear-of-snakes-8458939/)) and [ViRaL Bokha](https://www.pexels.com/photo/clear-blue-sky-with-fluffy-clouds-31195940/) - many thanks!"
@@ -122,7 +122,7 @@ Around three a.m., they stopped at a Waffle House in Georgia. Sergei slept in a 
 
 Nicki slipped away to the bathroom where she wiped away her eye boogers, black with mascara. Her face felt stretched, like a mask, and she splashed water on herself until the leftover makeup mostly wiped away with a paper towel. Her freckles came out. She hated how they made her look like a child. She was twenty, dammit.
 
-“*You’re only twenty, dammit,”* Mom’s voicemail screeched. Protective, but angry, but also ready to clean up her mess. *“Your* father *had to find your* car *parked in some* neigh*borhood in Glen* Burnie*. You’re* smarter *than this, Nicki—”* She deleted the message. 
+“*You’re only twenty, dammit,”* Mom’s voicemail screeched. Protective, but angry, but also ready to clean up her mess. *“Your* father *had to find your* car *parked in some* neigh*borhood in Glen* Burnie. *You’re* smarter *than this, Nicki—”* She deleted the message. 
 
 When she emerged, Sergei was snoring loudly. “Hey, this isn’t a motel,” the waitress said.
 
