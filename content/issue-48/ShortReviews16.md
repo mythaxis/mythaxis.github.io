@@ -49,11 +49,11 @@ With its unspecified point in time but Depression era air, you could guess at wh
 
 ---
 
-Finally breaking free of the grip of that fateful Wednesday in March, and in order that I'm able to end Mythaxis Magazine's 2026 on the highest possibly note of pure, unadulterated class, my no-prize-attached award for least expected climax came courtesy of *[GUILTY](https://www.guiltycrimemag.com/)*, which seeks to update the crime fiction zines of the 1950s for the modern age.
+Finally breaking free of the grip of that fateful Wednesday in March, and in order that I'm able to end Mythaxis Magazine's 2026 on the highest possible note of pure, unadulterated class, my no-prize-attached award for least expected climax came courtesy of *[GUILTY](https://www.guiltycrimemag.com/)*, which seeks to update the crime fiction zines of the 1950s for the modern age.
 
 Arriving a whole three months later than those previous yarns, Jay Randall's [**Dental Work**](https://www.guiltycrimemag.com/flash/dental-work-by-jay-randall) was my pick from *GUILTY*'s punchy online flash output. It briefly introduces low-life hustler Coleman Hayes and his honey-trap hooking collaborator Natasha as they make to profit on the lusty interests of yet another unfortunate, who finds himself swinging in the wind when confronted by Coleman, a camera, and a handgun. Coleman's not all bad though: he just wants a payday, with the incriminating photography merely an encouragement not to turn to the authorities rather than long-term blackmail fodder.
 
-It has a happy ending, you'll be pleased to hear, which I'm not going to completely spoil. But, as the top comment under the story rightly mentions, when Chekhov's eighteen-inch purple latex dildo with dangling rubber balls gets name-dropped at the start of a piece, it's probably going to be important again.
+It has a happy ending, you'll be pleased to hear, which I'm not going to completely spoil. But, as the top comment under the story rightly mentions, when Chekhov's eighteen-inch purple latex dildo with dangling rubber balls gets name-dropped at the start of a piece, it's probably going to be important again before the end.
 
 *Which end, though: balls or business?*
 
