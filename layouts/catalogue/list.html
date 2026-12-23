@@ -2,7 +2,7 @@
      Excludes reviews (type: review and old-style genre: review) — those have their own catalogue page. */}}
 {{ $allStories := slice }}
 
-{{ range (where .Site.AllPages "Type" "stock") }}
+{{ range (where .Site.Pages "Type" "stock") }}
   {{/* Skip old-style reviews (type: stock with genre/genres containing "review") */}}
   {{ $genres := .Params.genres | default (.Params.genre | default (slice)) }}
   {{ if not (in $genres "review") }}
@@ -15,7 +15,7 @@
   {{ end }}
 {{ end }}
 
-{{ $xway2metadata := index .Site.Data "xway2metadata" }}
+{{ $xway2metadata := index hugo.Data "xway2metadata" }}
 {{ $xway2metadata = (where $xway2metadata "category" "ne" "Editorial") }}
 {{ range $xway2metadata }}
   {{ $item := dict

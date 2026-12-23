@@ -23,7 +23,7 @@
   {{ end }}
 {{ end }}
 
-{{ $xway2metadata := index .Site.Data "xway2metadata" }}
+{{ $xway2metadata := index hugo.Data "xway2metadata" }}
 {{ $xway2metadata = (where $xway2metadata "category" "eq" "Editorial") }}
 {{ $editorials = $editorials | append $xway2metadata }}
 

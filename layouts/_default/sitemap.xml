@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
 {{/* Hide genres and authors, for self-control and person privacy, respectively. */}}
-  {{ range (where .Site.AllPages "Section" "not in" (slice "genres" "authors")) }}
+  {{ range (where .Site.Pages "Section" "not in" (slice "genres" "authors")) }}
     {{- if .Permalink -}}
   <url>
     <loc>{{ .RelPermalink }}</loc>{{ if not .Lastmod.IsZero }}
@@ -25,7 +25,7 @@
   {{ end }}
 
 
-  {{ range (index .Site.Data "xway2metadata") }}
+  {{ range (index hugo.Data "xway2metadata") }}
   <url>
     <loc>{{ path.Join .Site.BaseURL .relurl | relURL }}</loc>
     <lastmod>{{ .date }}</lastmod>

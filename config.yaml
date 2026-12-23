@@ -5,7 +5,7 @@ uglyurls: true
 relativeurls: true
 canonifyURLs: true
 disableHugoGeneratorInject: true
-languageCode: en-us
+locale: en-us
 theme: massively
 publishDir: docs
 googleanalytics: 'G-HLLJQL5J00'
@@ -14,7 +14,7 @@ disableKinds:
   - RSS
 languages:
   en:
-    languageName: English
+    label: English
 staticDir:
 - static
 - static-xway

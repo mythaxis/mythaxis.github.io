@@ -4,7 +4,7 @@
 {{ $authorIndex := slice }}
 {{/* Exclude editorials: skip type: editorial, and also old-style pages with slug: editorial */}}
 {{ $pages := where .Site.Pages "Type" "in" (slice "stock" "review") }}
-{{ $xway2metadata := index .Site.Data "xway2metadata" }}
+{{ $xway2metadata := index hugo.Data "xway2metadata" }}
 {{ $xway2metadata = (where $xway2metadata "category" "ne" "Editorial") }}
 
 

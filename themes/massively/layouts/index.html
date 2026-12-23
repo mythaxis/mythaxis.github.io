@@ -41,11 +41,11 @@
 					<div id="main">
 
 						{{ if (eq $postsFeaturedPostEnabled true) }}
-						{{ partial "posts/featured.html" (dict "firstpost" $firstPost "siteData" (index .Site.Data .Site.Language.Lang)) }}
+						{{ partial "posts/featured.html" (dict "firstpost" $firstPost "siteData" (index hugo.Data .Site.Language.Lang)) }}
 						{{ end }}
 
 						{{ if (not (and (eq (len $posts) 1) (eq $postsFeaturedPostEnabled true))) }}
-							{{ partial "posts/list.html" (dict "posts" $postsPaging "siteData" (index .Site.Data .Site.Language.Lang)) }}
+							{{ partial "posts/list.html" (dict "posts" $postsPaging "siteData" (index hugo.Data .Site.Language.Lang)) }}
 						{{ end }}
 
 						{{ $paginator := .Paginator }}

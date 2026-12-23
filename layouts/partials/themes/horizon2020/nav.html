@@ -13,7 +13,7 @@
 {{- $page := .Page -}}
 {{- $section := .Section -}}
 
-{{ $data := index $page.Site.Data $page.Site.Language.Lang }}
+{{ $data := index hugo.Data $page.Site.Language.Lang }}
 <nav id="nav">
     <ul class="links">
         

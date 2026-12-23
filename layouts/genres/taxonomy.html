@@ -5,7 +5,7 @@
 {{ $genreIndex := slice }}
 {{ $ignoreGenres := slice "editorial" "review" }}
 {{ $genreTaxonomy := .Site.Taxonomies.genres }}
-{{ $xway2metadata := where (index .Site.Data "xway2metadata") "genre" "ne" nil }}
+{{ $xway2metadata := where (index hugo.Data "xway2metadata") "genre" "ne" nil }}
 
 {{/* Generate unique term name list from the two data sources */}}
 {{ $allGenres := slice }}
