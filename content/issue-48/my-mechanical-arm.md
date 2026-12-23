@@ -9,7 +9,7 @@ authors:
 - C. E. O’Conaing
 copyright: "© C. E. O’Conaing 2026 All Rights Reserved"
 
-description: "I hope you'll agree that, while certainly being 'all crime', our stories have delivered a bit of everything. We've had the down-to-earth and the larger-than-life, cops and crooks, romance and cruelty, some comedy, some horror… so why not just a hint of sci-fi with our final serving? C. E. O’Conaing sees us off with, well, another reason tech CEOs might be advised to treat rest of us with just a little more consideration."
+description: "I hope you'll agree that, while certainly being 'all crime', our stories have delivered a bit of everything. We've had the down-to-earth and the larger-than-life, cops and crooks, romance and cruelty, some comedy, some horror… so why not just a hint of sci-fi with our final serving? C. E. O’Conaing sees us off with, well, another reason tech CEOs might be advised to treat the rest of us with just a little more consideration."
 
 image: images/MyMechanicalArm1000.jpg
 imageCopyright: The title picture was created from an picture by [SeventyFour](https://depositphotos.com/photo/high-angle-view-young-woman-sitting-exercise-mat-sports-equipments-686985736.html) purchased from Depositphotos, plus free to use images by [cottonbro studio](https://www.pexels.com/photo/portrait-of-a-man-looking-up-7885471/), [Marta Branco](https://www.pexels.com/photo/gun-and-bullets-on-table-20420894/), [Sternsteiger Stahlwaren](https://www.pexels.com/photo/knife-and-artichokes-16400180/), and [Laura Tancredi](https://www.pexels.com/photo/textured-background-of-wooden-wall-with-spots-7078052/) - many thanks!
