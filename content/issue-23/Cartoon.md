@@ -5,6 +5,7 @@ issue: Issue 23
 
 genres:
 - non-fiction
+- horror
 authors:
 - Liam Baldwin
 copyright: "© Liam Baldwin 2020 All Rights Reserved"
@@ -16,8 +17,6 @@ type: stock
 slug: cartoon
 featured: false
 weight: 7
-genres:
-- "horror"
 
 morelink: 'I would'
 ---

@@ -6,6 +6,7 @@ issue: Issue 23
 genres:
 - slipstream
 - horror
+- fantasy
 authors:
 - Skye Allen
 image: images/Alight.png
@@ -17,8 +18,6 @@ description: "Depending on her name at the time, Skye Allen either does fantasy 
 type: stock
 slug: alight
 weight: 4
-genres:
-- "fantasy"
 
 morelink: 'Watch and listen'
 ---

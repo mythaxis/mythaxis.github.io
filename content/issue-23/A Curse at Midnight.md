@@ -17,8 +17,6 @@ description: "Afrofuturism is riding a wave of popularity around the world, but 
 type: stock
 slug: curse-midnight
 weight: 3
-genres:
-- "fantasy"
 
 morelink: 'Look closer'
 ---

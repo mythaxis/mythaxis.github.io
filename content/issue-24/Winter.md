@@ -9,9 +9,9 @@ authors:
 - David Whitmarsh
 copyright: '© David Whitmarsh 2020 All Rights Reserved'
 
-description: "Our recent issues have welcomed a host of new faces to Mythaxis, in this latest including a first fiction sale - and now we are proud to also present not just that but a first ever publication, full stop! David Whitmarsh\'s story of transitions introduces us to a world clawing its way back from the brink - but things with claws must always be treated with caution..."
+description: "Our recent issues have welcomed a host of new faces to Mythaxis, in this latest including a first fiction sale - and now we are proud to also present not just that but a first ever publication, full stop! David Whitmarsh's story of transitions introduces us to a world clawing its way back from the brink - but things with claws must always be treated with caution..."
 
-morelink: "Don\'t wait for Spring"
+morelink: "Don't wait for Spring"
 
 image: images/Winter.png
 imageCopyright: "The title picture was created using Creative Commons images - many thanks to the following creators: [Pixabay](https://www.pexels.com/photo/black-and-white-cold-fog-forest-235621/) and [Gantas Vaiciulènas](https://www.pexels.com/photo/person-walking-on-snow-1891882/)."
