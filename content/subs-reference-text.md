@@ -3,10 +3,10 @@ title: "Submission Guidelines backup"
 date: 
 type: 
 slug: 
-menus:
-  nebula:
-    name: "Subs-backup"
-    weight: 
+# menus:
+#   nebula:
+#     name: "Subs-backup"
+#     weight: 
 ---
 ***Mythaxis Magazine* is open to submissions!**
 ***Mythaxis Magazine* is currently closed to submissions.**
