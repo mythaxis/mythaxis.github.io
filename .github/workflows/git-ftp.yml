@@ -7,7 +7,7 @@ on:
       logLevel:
         description: 'Whatcha doing?'     
         required: true
-        default: 'Deploying mythaxis inni 🎉'
+        default: 'Deploying to mythic-beasts 🎉'
 
 jobs:
   printInputs:
