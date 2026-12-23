@@ -32,6 +32,6 @@ jobs:
         username: ${{ secrets.FTP_USERNAME }}
         password: ${{ secrets.FTP_PASSWORD }}
         server-dir: ${{ secrets.SERVER_DIR }}
-        protocol: ftps
+        protocol: ftp
         timeout: 120000 # ms; default is 30000
         
