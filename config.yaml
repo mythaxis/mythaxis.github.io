@@ -1,4 +1,5 @@
 title: MYTHAXIS MAGAZINE
+baseURL: /
 
 # To make .html URL's and relative links to avoid baseURL
 uglyurls: true
