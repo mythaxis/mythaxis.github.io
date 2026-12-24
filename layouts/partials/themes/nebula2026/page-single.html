@@ -114,7 +114,7 @@
   <div class="story-end__author">
     {{ if eq $page.Slug "about" }}
       {{/* About page: show cover artist footer */}}
-      {{ partial "themes/nebula2026/coverartist-footer" (dict "Page" $page "Section" $section) }}
+      {{ partial "themes/nebula2026/coverartist-footer" (dict "Page" $page "Section" $section "Theme" "nebula2026") }}
     {{ else }}
       {{/* Other pages: show author footer if authors exist */}}
       {{ partial "authorfooter" $page }}

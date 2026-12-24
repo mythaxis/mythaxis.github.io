@@ -20,20 +20,21 @@
 {{- $page := .Page -}}
 {{- $section := .Section -}}
 
-{{/* Resolve cover artist: page-level OR section-level OR current issue */}}
+{{/* Resolve cover artist and image copyright: page-level OR section-level OR current issue */}}
 {{- $coverArtist := $page.Params.coverArtist -}}
-{{- if not $coverArtist -}}
-  {{- if $section -}}
-    {{- $coverArtist = $section.Params.coverArtist -}}
-  {{- end -}}
+{{- $imageCopyright := $page.Params.imageCopyright -}}
+{{- if $section -}}
+  {{- $coverArtist = $coverArtist | default $section.Params.coverArtist -}}
+  {{- $imageCopyright = $imageCopyright | default $section.Params.imageCopyright -}}
 {{- end -}}
 {{/* Fall back to current issue if still not set */}}
-{{- if not $coverArtist -}}
+{{- if or (not $coverArtist) (not $imageCopyright) -}}
   {{- with site.Params.currentIssue -}}
     {{- $issueSlug := . | urlize -}}
     {{- $currentIssue := site.GetPage (print "/" $issueSlug "/__index.md") -}}
     {{- if $currentIssue -}}
-      {{- $coverArtist = $currentIssue.Params.coverArtist -}}
+      {{- $coverArtist = $coverArtist | default $currentIssue.Params.coverArtist -}}
+      {{- $imageCopyright = $imageCopyright | default $currentIssue.Params.imageCopyright -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
@@ -61,7 +62,7 @@
 				<p class="nebula-support-text"><strong>Mythaxis</strong> is forever free to read, but if you'd like to support us you can do so <a href="https://ko-fi.com/mythaxismagazine">here</a> (but only if you <em>really</em> want to!)</p>
 			</div>
 			<div class="nebula-copyright-info">
-				{{ with $page.Params.imageCopyright }}
+				{{ with $imageCopyright }}
 				<p class="nebula-image-copyright">{{ . | markdownify }}</p>
 				{{ end }}
 			</div>
